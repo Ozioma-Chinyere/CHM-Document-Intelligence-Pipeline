@@ -1,0 +1,21 @@
+# Ignore all extracted images, temp files
+extracted_images/
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+
+# Ignore system files
+.DS_Store
+
+# Ignore Docker images/layers (optional)
+*.tar
+
+# Never allow private weights into the Docker build context
+model/*.pt
+model/*.weights
+*.pt
+
+# Ignore local data
+data/
+output/
+extracted_images/

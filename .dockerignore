@@ -1,0 +1,16 @@
+.git
+.venv/
+__pycache__/
+*.pyc
+*.log
+.ipynb_checkpoints
+
+# Never allow private weights into the Docker build context
+model/*.pt
+model/*.weights
+*.pt
+
+# Ignore local data
+data/
+output/
+extracted_images/
