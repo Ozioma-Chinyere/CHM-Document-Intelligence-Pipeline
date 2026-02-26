@@ -73,6 +73,7 @@ The pipeline transforms unstructured files into a structured CSV for auditing:
 CHM_DOCUMENT_INTELLIGENCE_PIPELINE/
 ├── .dockerignore
 ├── .gitignore
+├── .gitattributes     <-- [Enforces LF line endings across platforms]
 ├── Dockerfile
 ├── main.py
 ├── requirements.txt
